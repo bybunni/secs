@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "secs"
+version = "0.1.0"
+description = "Simple Entity Component System — A teaching ECS framework with grid world simulation"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Christopher Serrano"},
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment :: Simulation",
+    "Topic :: Education",
+]
+
+[project.scripts]
+secs = "secs.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["secs*"]
